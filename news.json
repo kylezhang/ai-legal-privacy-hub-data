@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-11-28T07:48:27.575Z",
+  "lastSyncedAt": "2026-11-28T20:01:11.911Z",
   "items": [
+    {
+      "id": "https://aiverifyfoundation.sg/category/resources",
+      "title": "Resources Archives - AI Verify Foundation",
+      "summary": "The development of the crosswalk is an important step towards harmonisation of international AI governance frameworks to reduce industry’s cost to meet multiple requirements. The joint effort also signals Singapore’s and...",
+      "url": "https://aiverifyfoundation.sg/category/resources",
+      "source": "AI Verify Foundation",
+      "publishedAt": "2026-11-28T20:01:03.093Z",
+      "category": "Compliance Guidance",
+      "region": "Singapore",
+      "title_zh": "资源档案 - AI Verify基金会",
+      "summary_zh": "对照表的制定是朝着统一国际人工智能治理框架迈出的重要一步，有助于降低行业为满足多项要求而付出的成本。这项联合工作也表明新加坡和……"
+    },
+    {
+      "id": "https://www.unesco.org/en/articles/recommendation-ethics-artificial-intelligence",
+      "title": "Recommendation on the Ethics of Artificial Intelligence | UNESCO",
+      "summary": "Publication # Recommendation on the Ethics of Artificial Intelligence UNESCO's first-ever global standard on AI ethics – the ‘Recommendation on the Ethics of Artificial Intelligence’, adopted in 2021, is applicable to al...",
+      "url": "https://www.unesco.org/en/articles/recommendation-ethics-artificial-intelligence",
+      "source": "UNESCO",
+      "publishedAt": "2026-11-28T20:01:03.093Z",
+      "category": "Policy / Regulation",
+      "region": "Global",
+      "title_zh": "《人工智能伦理建议书》| 联合国教科文组织",
+      "summary_zh": "出版物 # 《人工智能伦理建议书》这是教科文组织有史以来首个关于人工智能伦理的全球标准——《人工智能伦理建议书》于2021年通过，适用于……"
+    },
     {
       "id": "https://www.oaic.gov.au/__data/assets/pdf_file/0030/269652/Law-Council-of-Australia.pdf",
       "title": "ADM Transparency Obligation",
