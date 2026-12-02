@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-12-01T02:02:09.091Z",
+  "lastSyncedAt": "2026-12-02T02:28:19.611Z",
   "items": [
+    {
+      "id": "https://www.esafety.gov.au/newsroom/blogs/online-harms-know-no-borders-the-response-shouldnt-either",
+      "title": "Online harms know no borders. The response shouldn’t either. | eSafety Commissioner",
+      "summary": "Third, the purveyors and profiteers of the new frontier of AI must consider how to make their creations safe as well as powerful. Next week, Ofcom will set out its thinking around AI chatbots and companions, identifying ...",
+      "url": "https://www.esafety.gov.au/newsroom/blogs/online-harms-know-no-borders-the-response-shouldnt-either",
+      "source": "eSafety Commissioner",
+      "publishedAt": "2026-12-02T02:28:10.866Z",
+      "category": "Case & Enforcement",
+      "region": "Australia",
+      "title_zh": "线上危害不分国界。应对措施也不应有国界。|网络安全专员",
+      "summary_zh": "第三，人工智能新领域的提供者和牟利者必须考虑如何使他们的创造既安全又强大。下周，Ofcom将阐述其对人工智能聊天机器人和伴侣的看法，并确定……"
+    },
+    {
+      "id": "https://www.oaic.gov.au/__data/assets/pdf_file/0040/269599/Australian-Association-of-National-Advertisers-AANA.pdf",
+      "title": "Australian-Association-of-National-Advertisers-AANA.pdf",
+      "summary": "The introducƟon of Australian Privacy Principles (APP) 1.7–1.9 establishes a mandatory framework for disclosing the use of personal informaƟon in computer programs that make, or substanƟally assist in making, decisions t...",
+      "url": "https://www.oaic.gov.au/__data/assets/pdf_file/0040/269599/Australian-Association-of-National-Advertisers-AANA.pdf",
+      "source": "OAIC",
+      "publishedAt": "2026-12-02T02:28:10.866Z",
+      "category": "Privacy / Data Protection",
+      "region": "Australia",
+      "title_zh": "澳大利亚国家广告商协会-AANA.pdf",
+      "summary_zh": "澳大利亚隐私原则（APP）1.7–1.9的引入建立了一个强制性框架，用于披露在做出或在很大程度上协助做出决策的计算机程序中使用个人信息的情况……"
+    },
     {
       "id": "https://aiverifyfoundation.sg/category/resources",
       "title": "Resources Archives - AI Verify Foundation",
