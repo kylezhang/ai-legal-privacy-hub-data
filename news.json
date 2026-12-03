@@ -1,7 +1,67 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-12-02T02:28:19.611Z",
+  "lastSyncedAt": "2026-12-03T07:19:23.764Z",
   "items": [
+    {
+      "id": "https://www.imda.gov.sg/resources/innovative-tech-companies-directory/stance-ai",
+      "title": "Stance AI | IMDA",
+      "summary": "Our efforts to shape international rules and norms in the digital domain Our efforts to build Singapore as a trusted Data Hub Learn more about IMDA’s career opportunities and join us as Architects of Singapore’s Digital ...",
+      "url": "https://www.imda.gov.sg/resources/innovative-tech-companies-directory/stance-ai",
+      "source": "IMDA",
+      "publishedAt": "2026-12-03T07:19:15.393Z",
+      "category": "Compliance Guidance",
+      "region": "Singapore",
+      "title_zh": "人工智能立场 | IMDA",
+      "summary_zh": "我们致力于在数字领域制定国际规则和规范我们致力于将新加坡打造为值得信赖的数据枢纽了解有关IMDA职业机会的更多信息，并加入我们，成为新加坡数字……的缔造者"
+    },
+    {
+      "id": "https://www.oaic.gov.au/news/speeches/marketing-association-of-australia-webinar",
+      "title": "Marketing Association of Australia Webinar | OAIC",
+      "summary": "We are about 2 months away from 2 important developments – the new requirement in the Privacy Act for entities to be transparent about their use of automated decision making (ADM), and the deadline for finalisation and r...",
+      "url": "https://www.oaic.gov.au/news/speeches/marketing-association-of-australia-webinar",
+      "source": "OAIC",
+      "publishedAt": "2026-12-03T07:19:15.393Z",
+      "category": "Privacy / Data Protection",
+      "region": "Australia",
+      "title_zh": "澳大利亚营销协会网络研讨会 | OAIC",
+      "summary_zh": "距离两项重要进展还有大约2个月的时间——《隐私法》中对实体提出的新要求，即其在使用自动化决策（ADM）方面必须做到透明，以及最终确定和……的截止日期。"
+    },
+    {
+      "id": "https://www.oaic.gov.au/news/media-centre/oaic-issues-first-infringement-and-compliance-notices-under-new-powers",
+      "title": "OAIC issues first infringement and compliance notices under new powers | OAIC",
+      "summary": "“Australians have made it clear that they want stronger privacy protections,” said Australian Privacy Commissioner Carly Kind. “Too often, consent doesn’t feel like a genuine choice, and people feel they have little cont...",
+      "url": "https://www.oaic.gov.au/news/media-centre/oaic-issues-first-infringement-and-compliance-notices-under-new-powers",
+      "source": "OAIC",
+      "publishedAt": "2026-12-03T07:19:15.393Z",
+      "category": "Privacy / Data Protection",
+      "region": "Australia",
+      "title_zh": "OAIC根据新赋予的权力首次发布侵权和合规通知 | OAIC",
+      "summary_zh": "澳大利亚隐私专员Carly Kind表示：“澳大利亚人已明确表示，他们希望获得更强有力的隐私保护。” “很多时候，同意并不像一种真正的选择，人们觉得他们几乎没有……"
+    },
+    {
+      "id": "https://oecd.ai/en/incidents/2026-11-14-f63c",
+      "title": "AI Military Robot Startup Faces Financial Crisis and Governance Issues - OECD.AI",
+      "summary": "Organisations developing advanced AI systems can participate by submitting a report. By sharing information, they will facilitate transparency and comparability of risk mitigation measures. OECD.AI Index The OECD.AI Inde...",
+      "url": "https://oecd.ai/en/incidents/2026-11-14-f63c",
+      "source": "OECD AI",
+      "publishedAt": "2026-12-03T07:19:15.393Z",
+      "category": "Privacy / Data Protection",
+      "region": "Global",
+      "title_zh": "人工智能军事机器人初创公司面临财务危机和治理问题 - OECD.AI",
+      "summary_zh": "开发先进人工智能系统的组织可以通过提交报告来参与。通过共享信息，它们将促进风险缓解措施的透明度和可比性。OECD.AI 指数 OECD.AI 指数……"
+    },
+    {
+      "id": "https://www.unesco.org/ethics-ai/en/global-hub/ethiopia",
+      "title": "Ethiopia - Global Hub",
+      "summary": "- Ethiopia’s legal environment provides an important horizontal foundation for AI governance. This framework is shaped by both recent and longstanding instruments, including the Personal Data Protection Proclamation (PDP...",
+      "url": "https://www.unesco.org/ethics-ai/en/global-hub/ethiopia",
+      "source": "UNESCO",
+      "publishedAt": "2026-12-03T07:19:15.393Z",
+      "category": "Privacy / Data Protection",
+      "region": "Global",
+      "title_zh": "埃塞俄比亚 - 全球枢纽",
+      "summary_zh": "- 埃塞俄比亚的法律环境为人工智能治理奠定了重要的横向基础。这一框架受到近期和长期文书的影响，包括《个人数据保护公告》（PDP……"
+    },
     {
       "id": "https://www.esafety.gov.au/newsroom/blogs/online-harms-know-no-borders-the-response-shouldnt-either",
       "title": "Online harms know no borders. The response shouldn’t either. | eSafety Commissioner",
