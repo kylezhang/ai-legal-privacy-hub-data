@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-12-03T07:19:23.764Z",
+  "lastSyncedAt": "2026-12-04T07:55:40.218Z",
   "items": [
+    {
+      "id": "https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261123",
+      "title": "Statement by the Privacy Commissioner of Canada to the Standing Committee on Access to Information, Privacy and Ethics on its study of the Use of Artificial Intelligence in Algorithmic Pricing - Office of the Privacy Commissioner of Canada",
+      "summary": "Given the privacy issues raised by personalized algorithmic pricing, my Office will be developing new formal guidance setting out how current privacy law applies to it and setting out our key expectations so that Canadia...",
+      "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261123",
+      "source": "OPC Canada",
+      "publishedAt": "2026-12-04T07:55:30.918Z",
+      "category": "Privacy / Data Protection",
+      "region": "Canada",
+      "title_zh": "加拿大隐私专员就信息获取、隐私和道德常设委员会关于人工智能在算法定价中应用的研究所作的声明——加拿大隐私专员办公室",
+      "summary_zh": "鉴于个性化算法定价引发的隐私问题，本办公室将制定新的正式指南，阐明现行隐私法如何适用于个性化算法定价，并阐明我们的主要期望，以便加拿大……"
+    },
+    {
+      "id": "https://www.priv.gc.ca/en/about-the-opc/what-we-do/consultations/completed-consultations/consultation-ai/notice-avis_ai",
+      "title": "Notice of consultation and call for comments on AI consultation paper - Office of the Privacy Commissioner of Canada",
+      "summary": "The Office of the Privacy Commissioner of Canada (OPC) is currently engaged in legislative reform policy analysis of both federal privacy laws. We are examining artificial intelligence (AI) as a subset of this work as it...",
+      "url": "https://www.priv.gc.ca/en/about-the-opc/what-we-do/consultations/completed-consultations/consultation-ai/notice-avis_ai",
+      "source": "OPC Canada",
+      "publishedAt": "2026-12-04T07:55:30.918Z",
+      "category": "Privacy / Data Protection",
+      "region": "Canada",
+      "title_zh": "关于人工智能咨询文件的征求意见通知和征求意见书 - 加拿大隐私专员办公室",
+      "summary_zh": "加拿大隐私专员办公室（OPC）目前正在对两项联邦隐私法进行立法改革政策分析。我们正在将人工智能（AI）作为这项工作的一个子集进行研究，因为……"
+    },
+    {
+      "id": "https://oecd.ai/en/dashboards/ai-principles/P12",
+      "title": "Shaping an enabling policy environment for AI (OECD AI Principle) - OECD.AI",
+      "summary": "Finally, the recommendation acknowledges the importance of oversight and assessment mechanisms to complement policy frameworks and experimentation. In this respect, there may be room for encouraging AI actors to develop ...",
+      "url": "https://oecd.ai/en/dashboards/ai-principles/P12",
+      "source": "OECD AI",
+      "publishedAt": "2026-12-04T07:55:30.918Z",
+      "category": "Case & Enforcement",
+      "region": "Global",
+      "title_zh": "营造有利于人工智能发展的政策环境（经合组织人工智能原则）- OECD.AI",
+      "summary_zh": "最后，该建议承认监督和评估机制对于完善政策框架和试验的重要性。在这方面，可能有空间鼓励人工智能参与者制定……"
+    },
+    {
+      "id": "https://oecd.ai/en/dashboards/national/norway",
+      "title": "National AI Policy Initiatives - OECD.AI",
+      "summary": "The Joint AI plan for the safe and effective use of AI in the Norwegian health and care services (2024–2025) aims to increase the use of safe and effective AI systems to maintain or improve service quality and free up ti...",
+      "url": "https://oecd.ai/en/dashboards/national/norway",
+      "source": "OECD AI",
+      "publishedAt": "2026-12-04T07:55:30.918Z",
+      "category": "Compliance Guidance",
+      "region": "Global",
+      "title_zh": "国家人工智能政策举措 - OECD.AI",
+      "summary_zh": "《挪威卫生和护理服务领域安全有效使用人工智能的联合人工智能计划》（2024–2025年）旨在增加安全有效的人工智能系统的使用，以保持或提高服务质量，并腾出……"
+    },
     {
       "id": "https://www.imda.gov.sg/resources/innovative-tech-companies-directory/stance-ai",
       "title": "Stance AI | IMDA",
