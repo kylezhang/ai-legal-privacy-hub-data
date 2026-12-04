@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-12-04T07:55:40.218Z",
+  "lastSyncedAt": "2026-12-04T20:50:36.828Z",
   "items": [
+    {
+      "id": "https://www.unesco.org/ethics-ai/en/node/707",
+      "title": "Bahrain | Global AI Ethics and Governance Observatory",
+      "summary": "The Information & eGovernment Authority (iGA) launched the National Policy for the Use of Artificial Intelligence in July 2025, built on four pillars, legal compliance, AI use and adoption, public education and awareness...",
+      "url": "https://www.unesco.org/ethics-ai/en/node/707",
+      "source": "UNESCO",
+      "publishedAt": "2026-12-04T20:50:25.774Z",
+      "category": "Compliance Guidance",
+      "region": "Global",
+      "title_zh": "巴林 | 全球人工智能伦理与治理观察站",
+      "summary_zh": "信息与电子政务管理局（iGA）于2025年7月发布了《人工智能使用国家政策》，该政策建立在四大支柱之上：法律合规、人工智能的使用和采用、公众教育和意识……"
+    },
+    {
+      "id": "https://oecd.ai/en/dashboards/policy-initiatives/national-governance-committee-for-new-generation-ai-5027",
+      "title": "National Governance Committee for New Generation AI - OECD.AI",
+      "summary": "The following document, issued by a state AI governance committee, lays out ethical norms for the use of AI in China. The following White Paper co-authored by a PRC state think tank describes the importance and difficult...",
+      "url": "https://oecd.ai/en/dashboards/policy-initiatives/national-governance-committee-for-new-generation-ai-5027",
+      "source": "OECD AI",
+      "publishedAt": "2026-12-04T20:50:25.774Z",
+      "category": "Compliance Guidance",
+      "region": "Global",
+      "title_zh": "新一代人工智能国家治理委员会 - OECD.AI",
+      "summary_zh": "以下文件由国家人工智能治理委员会发布，阐述了中国人工智能使用的伦理规范。以下由中国国家智库共同撰写的白皮书阐述了……的重要性和难度。"
+    },
     {
       "id": "https://www.priv.gc.ca/en/opc-actions-and-decisions/advice-to-parliament/2026/parl_261123",
       "title": "Statement by the Privacy Commissioner of Canada to the Standing Committee on Access to Information, Privacy and Ethics on its study of the Use of Artificial Intelligence in Algorithmic Pricing - Office of the Privacy Commissioner of Canada",
