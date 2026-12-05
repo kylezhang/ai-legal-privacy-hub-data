@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-12-05T07:45:27.950Z",
+  "lastSyncedAt": "2026-12-05T20:29:26.066Z",
   "items": [
+    {
+      "id": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261123",
+      "title": "News release: Privacy Commissioner of Canada appears before Standing Committee on Access to Information, Privacy and Ethics on its study of the Use of Artificial Intelligence in Algorithmic Pricing - Office of the Privacy Commissioner of Canada",
+      "summary": "Commissioner Dufresne announced that the OPC will be launching an exploratory consultation on personal algorithmic pricing with a view to developing guidance in the new year. ### Related link ### Media contact Office of ...",
+      "url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261123",
+      "source": "OPC Canada",
+      "publishedAt": "2026-12-05T20:29:18.689Z",
+      "category": "Privacy / Data Protection",
+      "region": "Canada",
+      "title_zh": "新闻稿：加拿大隐私专员就信息获取、隐私和道德常设委员会关于“在算法定价中使用人工智能”的研究出席该委员会会议——加拿大隐私专员办公室",
+      "summary_zh": "Dufresne专员宣布，OPC将就个人算法定价开展一次探索性磋商，以期在新的一年制定相关指南。### 相关链接 ### 媒体联系人……办公室"
+    },
+    {
+      "id": "https://www.oaic.gov.au/news/media-centre/oaic-issues-first-infringement-and-compliance-notices-under-new-powers?date=1",
+      "title": "OAIC issues first infringement and compliance notices under new powers | OAIC",
+      "summary": "“Australians have made it clear that they want stronger privacy protections,” said Australian Privacy Commissioner Carly Kind. “Too often, consent doesn’t feel like a genuine choice, and people feel they have little cont...",
+      "url": "https://www.oaic.gov.au/news/media-centre/oaic-issues-first-infringement-and-compliance-notices-under-new-powers?date=1",
+      "source": "OAIC",
+      "publishedAt": "2026-12-05T20:29:18.689Z",
+      "category": "Privacy / Data Protection",
+      "region": "Australia",
+      "title_zh": "OAIC根据新赋予的权力发布首批侵权和合规通知 | OAIC",
+      "summary_zh": "澳大利亚隐私专员Carly Kind表示：“澳大利亚人已明确表示，他们希望获得更强有力的隐私保护。” “很多时候，同意并不像一种真正的选择，人们觉得他们几乎没有……"
+    },
     {
       "id": "https://www.unesco.org/ethics-ai/en/node/707",
       "title": "Bahrain | Global AI Ethics and Governance Observatory",
