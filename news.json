@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-12-06T07:31:59.946Z",
+  "lastSyncedAt": "2026-12-06T20:30:39.667Z",
   "items": [
+    {
+      "id": "https://www.ofgem.gov.uk/sites/default/files/2026-11/ai-assurance-consultation.pdf",
+      "title": "AI Assurance Consultation",
+      "summary": "- Data protection and privacy: The guidance should complement existing Information Commissioner’s Office (ICO) AI guidance and data protection, avoiding conflicting expectations and enabling organisations to meet both as...",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-11/ai-assurance-consultation.pdf",
+      "source": "ofgem.gov.uk",
+      "publishedAt": "2026-12-06T20:30:33.218Z",
+      "category": "Privacy / Data Protection",
+      "region": "UK",
+      "title_zh": "AI保障咨询",
+      "summary_zh": "- 数据保护和隐私：该指南应补充现有的信息专员办公室（ICO）人工智能指南和数据保护，避免相互冲突的期望并使组织能够满足..."
+    },
+    {
+      "id": "https://www.coe.int/en/web/portal/-/the-council-of-europe-calls-for-responsible-governance-of-ai-at-un-security-council",
+      "title": "The Council of Europe calls for responsible governance of AI at UN Security Council - Portal",
+      "summary": "More than 60 States contributed to drafting the Framework Convention on artificial intelligence, which was opened for signature in September 2024. It establishes a legal architecture for governing transformative technolo...",
+      "url": "https://www.coe.int/en/web/portal/-/the-council-of-europe-calls-for-responsible-governance-of-ai-at-un-security-council",
+      "source": "Council of Europe",
+      "publishedAt": "2026-12-06T20:30:33.218Z",
+      "category": "Compliance Guidance",
+      "region": "Global",
+      "title_zh": "欧洲委员会呼吁联合国安理会对人工智能进行负责任的治理 - Portal",
+      "summary_zh": "60 多个国家参与起草了《人工智能框架公约》，该公约于 2024 年 9 月开放供签署。它建立了管理变革性技术的法律架构……"
+    },
+    {
+      "id": "https://www.coe.int/es/web/portal/-/the-council-of-europe-calls-for-responsible-governance-of-ai-at-un-security-council",
+      "title": "The Council of Europe calls for responsible governance of AI at UN security council - Portal",
+      "summary": "More than 60 States contributed to drafting the Framework Convention on artificial intelligence, which was opened for signature in September 2024. It establishes a legal architecture for governing transformative technolo...",
+      "url": "https://www.coe.int/es/web/portal/-/the-council-of-europe-calls-for-responsible-governance-of-ai-at-un-security-council",
+      "source": "Council of Europe",
+      "publishedAt": "2026-12-06T20:30:33.218Z",
+      "category": "Compliance Guidance",
+      "region": "Global",
+      "title_zh": "欧洲委员会呼吁联合国安理会对人工智能进行负责任的治理 - Portal",
+      "summary_zh": "60 多个国家参与起草了《人工智能框架公约》，该公约于 2024 年 9 月开放供签署。它建立了管理变革性技术的法律架构……"
+    },
     {
       "id": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261123",
       "title": "News release: Privacy Commissioner of Canada appears before Standing Committee on Access to Information, Privacy and Ethics on its study of the Use of Artificial Intelligence in Algorithmic Pricing - Office of the Privacy Commissioner of Canada",
