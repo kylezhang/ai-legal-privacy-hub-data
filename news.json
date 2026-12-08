@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-12-08T01:59:33.749Z",
+  "lastSyncedAt": "2026-12-08T18:25:25.896Z",
   "items": [
+    {
+      "id": "https://ico.org.uk/about-the-ico/data-protection-practitioners-conference-2026/morning-plenary/responsible-ai-personal-data-and-public-trust-from-principles-to-practice",
+      "title": "Responsible AI, personal data and public trust: from principles to practice",
+      "summary": "# Responsible AI, personal data and public trust: from principles to practice This talk uses the UK government's five AI regulatory principles as a framework for examining the opportunities and risks of AI-enabled system...",
+      "url": "https://ico.org.uk/about-the-ico/data-protection-practitioners-conference-2026/morning-plenary/responsible-ai-personal-data-and-public-trust-from-principles-to-practice",
+      "source": "ICO",
+      "publishedAt": "2026-12-08T18:25:17.374Z",
+      "category": "Case & Enforcement",
+      "region": "UK",
+      "title_zh": "负责任的人工智能、个人数据和公众信任：从原则到实践",
+      "summary_zh": "# 负责任的人工智能、个人数据和公众信任：从原则到实践本次演讲以英国政府的五项人工智能监管原则为框架，探讨人工智能赋能系统的机遇与风险……"
+    },
+    {
+      "id": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/advancing-ai/progress/consultations-government-canada-ai-register-what-we-heard.html",
+      "title": "Consultations on the Government of Canada AI Register: What We Heard - Canada.ca",
+      "summary": "# Consultations on the Government of Canada AI Register: What We Heard ## Common concerns and suggested changes ### 3. Information about risk and impact > > “The Register should clearly display each system’s Impact Level...",
+      "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/advancing-ai/progress/consultations-government-canada-ai-register-what-we-heard.html",
+      "source": "Government of Canada",
+      "publishedAt": "2026-12-08T18:25:17.374Z",
+      "category": "Privacy / Data Protection",
+      "region": "Canada",
+      "title_zh": "关于加拿大政府人工智能登记册的意见征询：我们听到的意见 - Canada.ca",
+      "summary_zh": "# 关于加拿大政府人工智能登记册的意见征询：我们听到的意见 ## 普遍关切的问题和建议的变更 ### 3. 有关风险和影响的信息 > > “登记册应清楚显示每个系统的影响级别……"
+    },
     {
       "id": "https://www.ofgem.gov.uk/sites/default/files/2026-11/ai-assurance-consultation.pdf",
       "title": "AI Assurance Consultation",
