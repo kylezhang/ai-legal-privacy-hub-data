@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-12-08T18:25:25.896Z",
+  "lastSyncedAt": "2026-12-09T11:21:26.821Z",
   "items": [
+    {
+      "id": "https://www.imda.gov.sg/business",
+      "title": "Architects of SG Digital Future | Businesses | IMDA",
+      "summary": "Transform Large Language Model testing with Project Moonshot Transform Large Language Model testing with Project Moonshot Learn more about this easy-to-use toolkit for businesses and developers to evaluate the quality an...",
+      "url": "https://www.imda.gov.sg/business",
+      "source": "IMDA",
+      "publishedAt": "2026-12-09T11:21:22.733Z",
+      "category": "Privacy / Data Protection",
+      "region": "Singapore",
+      "title_zh": "新加坡数字未来的缔造者 | 企业 | 新加坡资讯通信媒体发展局（IMDA）",
+      "summary_zh": "通过Project Moonshot革新大型语言模型测试通过Project Moonshot革新大型语言模型测试进一步了解这款易于使用的工具包，供企业和开发者评估……的质量。"
+    },
+    {
+      "id": "https://www.esafety.gov.au/about-us/consultation-cooperation/submissions",
+      "title": "Submissions | eSafety Commissioner",
+      "summary": "# Submissions ## 2026 ### November - Inquiry into the Online Safety Amendment (Digital Duty of Care) Bill 2026, Environment and Communications Legislation Committee ### October - Inquiry into the nature and drivers of ra...",
+      "url": "https://www.esafety.gov.au/about-us/consultation-cooperation/submissions",
+      "source": "eSafety Commissioner",
+      "publishedAt": "2026-12-09T11:21:22.733Z",
+      "category": "Privacy / Data Protection",
+      "region": "Australia",
+      "title_zh": "呈文 | 网络安全专员",
+      "summary_zh": "# 呈文 ## 2026年 ### 11月 - 对《2026年在线安全修正案（数字谨慎义务）法案》的质询，环境与通信立法委员会 ### 10月 - 对……的性质和驱动因素的质询……"
+    },
+    {
+      "id": "https://www.esafety.gov.au/industry/codes/enforcement-action",
+      "title": "Enforcement actions and outcomes | eSafety Commissioner",
+      "summary": "# Enforcement actions and outcomes ## Service: Name withheld on public safety grounds Outcome: Date: 19 May 2026. Provider: Name withheld on public safety grounds. Code or standard: Designated Internet Services Online Sa...",
+      "url": "https://www.esafety.gov.au/industry/codes/enforcement-action",
+      "source": "eSafety Commissioner",
+      "publishedAt": "2026-12-09T11:21:22.733Z",
+      "category": "Case & Enforcement",
+      "region": "Australia",
+      "title_zh": "执法行动及结果 | eSafety专员",
+      "summary_zh": "# 执法行动及结果 ## 服务：出于公共安全考虑，不予披露名称结果：日期：2026年5月19日。提供商：出于公共安全考虑，不予披露名称。规范或标准：《指定互联网服务在线安全规范》……"
+    },
+    {
+      "id": "https://oecd.ai/en/dashboards/policy-initiatives/dcceew-ai-ethics-and-governance-framework",
+      "title": "DCCEEW AI Ethics and Governance Framework - OECD.AI",
+      "summary": "# The OECD.AI Policy Navigator Our policy navigator is a living repository from more than 80 jurisdictions and organisations. Use the filters to browse initiatives and find what you are looking for. Overview National Int...",
+      "url": "https://oecd.ai/en/dashboards/policy-initiatives/dcceew-ai-ethics-and-governance-framework",
+      "source": "OECD AI",
+      "publishedAt": "2026-12-09T11:21:22.733Z",
+      "category": "Compliance Guidance",
+      "region": "Global",
+      "title_zh": "DCCEEW 人工智能伦理与治理框架 - OECD.AI",
+      "summary_zh": "# OECD.AI 政策导航器我们的政策导航器是一个动态的知识库，收录了来自80多个司法管辖区和组织的政策。使用筛选条件浏览各项举措，找到您要找的内容。概览国家/地区国际……"
+    },
     {
       "id": "https://ico.org.uk/about-the-ico/data-protection-practitioners-conference-2026/morning-plenary/responsible-ai-personal-data-and-public-trust-from-principles-to-practice",
       "title": "Responsible AI, personal data and public trust: from principles to practice",
