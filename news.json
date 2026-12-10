@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-12-10T03:00:21.873Z",
+  "lastSyncedAt": "2026-12-10T22:43:00.342Z",
   "items": [
+    {
+      "id": "https://www.gov.uk/government/publications/desnz-monitoring-and-evaluation-framework/department-for-energy-security-and-net-zero-monitoring-and-evaluation-framework",
+      "title": "Department for Energy Security and Net Zero: Monitoring and Evaluation Framework - GOV.UK",
+      "summary": "# Department for Energy Security and Net Zero: Monitoring and Evaluation Framework ## Appendices ### Annex 3: AI Checklist for Evaluation #### Section 1. Confirmation of principles and responsibility 1.1 Please confirm y...",
+      "url": "https://www.gov.uk/government/publications/desnz-monitoring-and-evaluation-framework/department-for-energy-security-and-net-zero-monitoring-and-evaluation-framework",
+      "source": "GOV.UK",
+      "publishedAt": "2026-12-10T22:42:55.450Z",
+      "category": "Privacy / Data Protection",
+      "region": "UK",
+      "title_zh": "能源安全与净零排放部：监测和评估框架 - GOV.UK",
+      "summary_zh": "# 能源安全和净零部：监测和评估框架 ## 附录 ### 附录3：人工智能评估清单 #### 第1节。原则和责任确认1.1 请确认……"
+    },
+    {
+      "id": "https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence?wbdisable=true",
+      "title": "Privacy and artificial intelligence (AI) - Office of the Privacy Commissioner of Canada",
+      "summary": "# Privacy and artificial intelligence (AI) ## AI-related news and announcements Get the latest news and information on AI from the OPC. - ### Privacy Commissioner of Canada appears before Senate Committee on Bill S-8 New...",
+      "url": "https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence?wbdisable=true",
+      "source": "OPC Canada",
+      "publishedAt": "2026-12-10T22:42:55.450Z",
+      "category": "Privacy / Data Protection",
+      "region": "Canada",
+      "title_zh": "隐私与人工智能（AI）- 加拿大隐私专员办公室",
+      "summary_zh": "# 隐私与人工智能（AI） ## 与人工智能相关的新闻和公告 获取OPC发布的人工智能最新新闻和信息。- ### 加拿大隐私专员就S-8号法案新……出席参议院委员会听证会"
+    },
+    {
+      "id": "https://www.oaic.gov.au/__data/assets/pdf_file/0031/266737/Little-Voices-Advisory.PDF",
+      "title": "Little-Voices-Advisory.PDF",
+      "summary": "Recommendation 2: Address the jurisdiction gap The Code should include specific guidance for Australian APP entities, including community sport clubs, on their obligations when contracting with overseas AI technology pro...",
+      "url": "https://www.oaic.gov.au/__data/assets/pdf_file/0031/266737/Little-Voices-Advisory.PDF",
+      "source": "OAIC",
+      "publishedAt": "2026-12-10T22:42:55.450Z",
+      "category": "Case & Enforcement",
+      "region": "Australia",
+      "title_zh": "Little-Voices-咨询意见.PDF",
+      "summary_zh": "建议2：弥补管辖权缺口《准则》应为澳大利亚APP实体（包括社区体育俱乐部）提供具体指导，说明其在与海外人工智能技术提供商签订合同时的义务……"
+    },
     {
       "id": "https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence",
       "title": "Privacy and artificial intelligence (AI) - Office of the Privacy Commissioner of Canada",
