@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-12-09T11:21:26.821Z",
+  "lastSyncedAt": "2026-12-10T03:00:21.873Z",
   "items": [
+    {
+      "id": "https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence",
+      "title": "Privacy and artificial intelligence (AI) - Office of the Privacy Commissioner of Canada",
+      "summary": "# Privacy and artificial intelligence (AI) ## AI-related news and announcements Get the latest news and information on AI from the OPC. - ### AI, privacy, and your business Publication - December 2, 2026 - ### Privacy Co...",
+      "url": "https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence",
+      "source": "OPC Canada",
+      "publishedAt": "2026-12-10T03:00:15.698Z",
+      "category": "Privacy / Data Protection",
+      "region": "Canada",
+      "title_zh": "隐私与人工智能（AI）- 加拿大隐私专员办公室",
+      "summary_zh": "# 隐私与人工智能（AI） ## 与人工智能相关的新闻和公告 获取OPC发布的人工智能最新新闻和信息。- ### 人工智能、隐私与您的企业发布日期 - 2026年12月2日 - ### 隐私专员……"
+    },
     {
       "id": "https://www.imda.gov.sg/business",
       "title": "Architects of SG Digital Future | Businesses | IMDA",
