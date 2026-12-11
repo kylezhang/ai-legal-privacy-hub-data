@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-12-10T22:43:00.342Z",
+  "lastSyncedAt": "2026-12-11T15:05:31.109Z",
   "items": [
+    {
+      "id": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/organisations-urged-to-check-whether-they-are-making-automated-decisions",
+      "title": "Organisations urged to check whether they are making automated decisions | ICO",
+      "summary": "# Organisations urged to check whether they are making automated decisions \"\"We are urging organisations to check whether they are using automated decision-making (ADM) and to ensure they understand their data protection...",
+      "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/organisations-urged-to-check-whether-they-are-making-automated-decisions",
+      "source": "ICO",
+      "publishedAt": "2026-12-11T15:05:22.474Z",
+      "category": "Privacy / Data Protection",
+      "region": "UK",
+      "title_zh": "敦促各组织检查其是否正在做出自动化决策 | ICO",
+      "summary_zh": "# 敦促各组织检查是否正在做出自动化决策“我们敦促各组织检查是否正在使用自动化决策 (ADM)，并确保他们了解其数据保护……"
+    },
+    {
+      "id": "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties",
+      "title": "AI Chatbots: Closing gaps and updating the Online Safety Act’s Illegal Content Duties - GOV.UK",
+      "summary": "# AI Chatbots: Closing gaps and updating the Online Safety Act’s Illegal Content Duties ## Ministerial foreword Many chatbots are already in scope of the Online Safety Act. But not all. Where chatbots do not search the l...",
+      "url": "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties",
+      "source": "GOV.UK",
+      "publishedAt": "2026-12-11T15:05:22.474Z",
+      "category": "Case & Enforcement",
+      "region": "UK",
+      "title_zh": "人工智能聊天机器人：弥补漏洞并更新《在线安全法》的非法内容义务 - GOV.UK",
+      "summary_zh": "# 人工智能聊天机器人：弥补漏洞并更新《在线安全法》的非法内容义务 ## 部长前言 许多聊天机器人已经属于《在线安全法》的适用范围。但并非所有聊天机器人都在其中。如果聊天机器人不搜索……"
+    },
+    {
+      "id": "https://www.esafety.gov.au/newsroom/media-releases/global-regulators-unite-in-sydney-to-tackle-ai-driven-harms-and-expand-international-network",
+      "title": "Global regulators unite in Sydney to tackle AI-driven harms and expand international network | eSafety Commissioner",
+      "summary": "During the meetings, GOSRN members endorsed a joint position statement outlining a shared commitment to prevent and address the creation and spread of AI-generated child sexual abuse material and non-consensual intimate ...",
+      "url": "https://www.esafety.gov.au/newsroom/media-releases/global-regulators-unite-in-sydney-to-tackle-ai-driven-harms-and-expand-international-network",
+      "source": "eSafety Commissioner",
+      "publishedAt": "2026-12-11T15:05:22.474Z",
+      "category": "Case & Enforcement",
+      "region": "Australia",
+      "title_zh": "全球监管机构在悉尼齐聚一堂，共同应对人工智能驱动的危害并扩大国际网络 | 网络安全专员",
+      "summary_zh": "在会议期间，GOSRN成员批准了一份联合立场声明，概述了各方对防止和处理人工智能生成儿童性虐待材料和未经同意的亲密……的共同承诺。"
+    },
     {
       "id": "https://www.gov.uk/government/publications/desnz-monitoring-and-evaluation-framework/department-for-energy-security-and-net-zero-monitoring-and-evaluation-framework",
       "title": "Department for Energy Security and Net Zero: Monitoring and Evaluation Framework - GOV.UK",
