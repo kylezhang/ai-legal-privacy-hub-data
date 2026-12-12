@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-12-11T15:05:31.109Z",
+  "lastSyncedAt": "2026-12-12T09:33:51.128Z",
   "items": [
+    {
+      "id": "https://www.gov.uk/business-and-industry/artificial-intelligence",
+      "title": "Artificial intelligence - GOV.UK",
+      "summary": "# Artificial intelligence ## Guidance and regulation - Guidance - 28 September 2026 - Department for Business, Innovation, Science and Trade, Department for Science, Innovation and Technology, and UK Research and Innovat...",
+      "url": "https://www.gov.uk/business-and-industry/artificial-intelligence",
+      "source": "GOV.UK",
+      "publishedAt": "2026-12-12T09:33:47.801Z",
+      "category": "Compliance Guidance",
+      "region": "UK",
+      "title_zh": "人工智能 - GOV.UK",
+      "summary_zh": "# 人工智能 ## 指导和监管 - 指导 - 2026年9月28日 - 商业、创新、科学和贸易部、科学、创新和技术部以及英国研究与创新……"
+    },
+    {
+      "id": "https://www.oaic.gov.au/news/media-centre/new-ai-transparency-rule-gives-australians-greater-control-over-their-data",
+      "title": "New AI transparency rule gives Australians greater control over their data | OAIC",
+      "summary": "Starting today the Privacy Act will require regulated entities to disclose the use of computer systems to make decisions that significantly affect the rights and interests of Australians. [...] From 10 December 2026, ent...",
+      "url": "https://www.oaic.gov.au/news/media-centre/new-ai-transparency-rule-gives-australians-greater-control-over-their-data",
+      "source": "OAIC",
+      "publishedAt": "2026-12-12T09:33:47.801Z",
+      "category": "Privacy / Data Protection",
+      "region": "Australia",
+      "title_zh": "新的人工智能透明度规则使澳大利亚人能够更好地掌控自己的数据 | OAIC",
+      "summary_zh": "从今天起，《隐私法》将要求受监管实体披露使用计算机系统做出对澳大利亚人权利和利益有重大影响的决策的情况。[...]自2026年12月10日起，……"
+    },
+    {
+      "id": "https://www.oaic.gov.au/news/blog/bringing-transparency-to-invisible-decisions",
+      "title": "Bringing transparency to invisible decisions | OAIC",
+      "summary": "As AI and automated decision-making systems (ADM) become more capable and more influential, transparency is likely to play an increasingly important role in maintaining trust and confidence in the decisions organisations...",
+      "url": "https://www.oaic.gov.au/news/blog/bringing-transparency-to-invisible-decisions",
+      "source": "OAIC",
+      "publishedAt": "2026-12-12T09:33:47.801Z",
+      "category": "Privacy / Data Protection",
+      "region": "Australia",
+      "title_zh": "为不可见的决策带来透明度 | OAIC",
+      "summary_zh": "随着人工智能和自动化决策系统（ADM）的能力和影响力不断增强，透明度很可能在维持对组织决策的信任和信心方面发挥越来越重要的作用……"
+    },
     {
       "id": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/organisations-urged-to-check-whether-they-are-making-automated-decisions",
       "title": "Organisations urged to check whether they are making automated decisions | ICO",
