@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-12-12T09:33:51.128Z",
+  "lastSyncedAt": "2026-12-13T04:25:34.315Z",
   "items": [
+    {
+      "id": "https://ico.org.uk/about-the-ico/our-information/our-strategies-and-plans/artificial-intelligence-and-biometrics-strategy/ai-and-biometrics-strategy-update-december-2026",
+      "title": "AI and biometrics strategy update – December 2026 | ICO",
+      "summary": "# AI and biometrics strategy update – December 2026 ## Give organisations certainty on how they can use AI and ADM responsibly under data protection law In December 2026, we published our final guidance on automated deci...",
+      "url": "https://ico.org.uk/about-the-ico/our-information/our-strategies-and-plans/artificial-intelligence-and-biometrics-strategy/ai-and-biometrics-strategy-update-december-2026",
+      "source": "ICO",
+      "publishedAt": "2026-12-13T04:25:29.956Z",
+      "category": "Privacy / Data Protection",
+      "region": "UK",
+      "title_zh": "人工智能和生物识别战略更新 – 2026 年 12 月 |首次代币发行",
+      "summary_zh": "# 人工智能和生物识别策略更新 – 2026 年 12 月 ## 让组织确定如何根据数据保护法负责任地使用人工智能和 ADM 2026 年 12 月，我们发布了关于自动决策的最终指南..."
+    },
+    {
+      "id": "https://www.priv.gc.ca/en/opc-actions-and-decisions/submissions-to-consultations/sub_ised_20260923?wbdisable=true",
+      "title": "Submission of the Office of the Privacy Commissioner of Canada on Enhancing trust in artificial intelligence through increased transparency - Office of the Privacy Commissioner of Canada",
+      "summary": "# Responses ## AI-generated content For instance, an organization making a decision about an individual may be less likely to rely on inaccurate synthetic content if it is clearly labelled as such. The proposed Protectin...",
+      "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/submissions-to-consultations/sub_ised_20260923?wbdisable=true",
+      "source": "OPC Canada",
+      "publishedAt": "2026-12-13T04:25:29.956Z",
+      "category": "Privacy / Data Protection",
+      "region": "Canada",
+      "title_zh": "加拿大隐私专员办公室提交的关于通过提高透明度增强对人工智能的信任的意见 - Office of the Privacy Commissioner of Canada",
+      "summary_zh": "# 响应 ## AI 生成的内容 例如，如果组织明确标记了不准确的合成内容，那么对个人做出决策的组织可能不太可能依赖不准确的合成内容。拟议的保护..."
+    },
+    {
+      "id": "https://www.imda.gov.sg/resources/innovative-tech-companies-directory/aiquris",
+      "title": "AIQURIS | IMDA",
+      "summary": "# Infocomm Media Development Authority - About IMDA - Careers at IMDA - Contact us - Feedback - FAQs - Sitemap - Subscribe to Newsletter - IMDA LinkedIn - IMDA Facebook - IMDA Instagram - IMDA YouTube - Report Vulnerabil...",
+      "url": "https://www.imda.gov.sg/resources/innovative-tech-companies-directory/aiquris",
+      "source": "IMDA",
+      "publishedAt": "2026-12-13T04:25:29.956Z",
+      "category": "Privacy / Data Protection",
+      "region": "Singapore",
+      "title_zh": "艾奎里斯 |信息通信媒体发展局",
+      "summary_zh": "# Infocomm 媒体发展管理局 - 关于 IMDA - IMDA 职业 - 联系我们 - 反馈 - 常见问题解答 - 站点地图 - 订阅时事通讯 - IMDA LinkedIn - IMDA Facebook - IMDA Instagram - IMDA YouTube - 报告漏洞..."
+    },
     {
       "id": "https://www.gov.uk/business-and-industry/artificial-intelligence",
       "title": "Artificial intelligence - GOV.UK",
