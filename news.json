@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-12-13T21:35:06.468Z",
+  "lastSyncedAt": "2026-12-14T14:03:38.064Z",
   "items": [
+    {
+      "id": "https://www.industry.gov.au/publications/national-ai-plan",
+      "title": "National AI Plan | Department of Industry Science and Resources",
+      "summary": "# Introduction The National AI Plan is the Australian Government's plan to grow the AI industry in Australia. The plan sets out the steps the government will take to support Australia to build an AI-enabled economy that ...",
+      "url": "https://www.industry.gov.au/publications/national-ai-plan",
+      "source": "Australian Government",
+      "publishedAt": "2026-12-14T14:03:32.220Z",
+      "category": "Compliance Guidance",
+      "region": "Australia",
+      "title_zh": "国家人工智能计划 | 工业、科学和资源部",
+      "summary_zh": "# 引言《国家人工智能计划》是澳大利亚政府旨在发展澳大利亚人工智能产业的计划。该计划阐述了政府将采取的措施，以支持澳大利亚建设一个由人工智能赋能的经济体，该经济体……"
+    },
     {
       "id": "https://ico.org.uk/about-the-ico/our-information/our-strategies-and-plans/artificial-intelligence-and-biometrics-strategy/ai-and-biometrics-strategy-update-december-2026",
       "title": "AI and biometrics strategy update – December 2026 | ICO",
