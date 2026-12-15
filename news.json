@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-12-14T14:03:38.064Z",
+  "lastSyncedAt": "2026-12-15T13:55:57.128Z",
   "items": [
+    {
+      "id": "https://www.unesco.org/en/artificial-intelligence?publicaciones_sobre_%C3%A9tica_en_inteligencia_artificial=",
+      "title": "Artificial Intelligence and emerging technologies | UNESCO",
+      "summary": "# Artificial Intelligence and emerging technologies ## UN Global Dialogue on AI Governance Coordinated by UNESCO and the ITU as the joint UN Secretariat, the Dialogue—mandated by the General Assembly—aims to ensure that ...",
+      "url": "https://www.unesco.org/en/artificial-intelligence?publicaciones_sobre_%C3%A9tica_en_inteligencia_artificial=",
+      "source": "UNESCO",
+      "publishedAt": "2026-12-15T13:55:50.066Z",
+      "category": "Compliance Guidance",
+      "region": "Global",
+      "title_zh": "人工智能和新兴技术 | 联合国教科文组织",
+      "summary_zh": "# 人工智能和新兴技术 ## 联合国人工智能治理全球对话由教科文组织和国际电联作为联合国联合秘书处协调，该对话由联合国大会授权，旨在确保……"
+    },
     {
       "id": "https://www.industry.gov.au/publications/national-ai-plan",
       "title": "National AI Plan | Department of Industry Science and Resources",
