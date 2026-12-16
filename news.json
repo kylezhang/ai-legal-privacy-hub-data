@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-12-15T13:55:57.128Z",
+  "lastSyncedAt": "2026-12-16T08:33:07.603Z",
   "items": [
+    {
+      "id": "https://www.imda.gov.sg/resources/blog/blog-articles/why-enterprise-ai-depends-on-getting-the-data-infrastructure-and-context-right",
+      "title": "Why Enterprise AI Depends on Getting the Data Infrastructure and Context Right | IMDA",
+      "summary": "Our efforts to shape international rules and norms in the digital domain Our efforts to build Singapore as a trusted Data Hub Learn more about IMDA’s career opportunities and join us as Architects of Singapore’s Digital ...",
+      "url": "https://www.imda.gov.sg/resources/blog/blog-articles/why-enterprise-ai-depends-on-getting-the-data-infrastructure-and-context-right",
+      "source": "IMDA",
+      "publishedAt": "2026-12-16T08:33:03.970Z",
+      "category": "Compliance Guidance",
+      "region": "Singapore",
+      "title_zh": "为什么企业人工智能有赖于正确的数据基础设施和背景 | IMDA",
+      "summary_zh": "我们致力于在数字领域制定国际规则和规范我们致力于将新加坡打造为值得信赖的数据枢纽了解更多有关IMDA的就业机会，并加入我们，成为新加坡数字……的缔造者"
+    },
     {
       "id": "https://www.unesco.org/en/artificial-intelligence?publicaciones_sobre_%C3%A9tica_en_inteligencia_artificial=",
       "title": "Artificial Intelligence and emerging technologies | UNESCO",
