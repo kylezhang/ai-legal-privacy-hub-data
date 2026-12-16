@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-12-16T08:33:07.603Z",
+  "lastSyncedAt": "2026-12-16T21:03:47.978Z",
   "items": [
+    {
+      "id": "https://oecd.ai/en/wonk/from-dialogue-to-delivery-making-ai-governance-work-in-southeast-asia",
+      "title": "From dialogue to delivery: making AI governance work in Southeast Asia - OECD.AI",
+      "summary": "# From dialogue to delivery: making AI governance work in Southeast Asia ## Moving from ideas to action The OECD AI Policy Toolkit is a practical resource that helps governments map their AI policy landscape, identify pr...",
+      "url": "https://oecd.ai/en/wonk/from-dialogue-to-delivery-making-ai-governance-work-in-southeast-asia",
+      "source": "OECD AI",
+      "publishedAt": "2026-12-16T21:03:42.809Z",
+      "category": "Compliance Guidance",
+      "region": "Global",
+      "title_zh": "从对话到落地：让人工智能治理在东南亚发挥作用 - OECD.AI",
+      "summary_zh": "# 从对话到落地：让人工智能治理在东南亚发挥作用 ## 从构想走向行动 经合组织人工智能政策工具包是一项实用资源，可帮助各国政府勾勒其人工智能政策格局、确定……"
+    },
     {
       "id": "https://www.imda.gov.sg/resources/blog/blog-articles/why-enterprise-ai-depends-on-getting-the-data-infrastructure-and-context-right",
       "title": "Why Enterprise AI Depends on Getting the Data Infrastructure and Context Right | IMDA",
@@ -2381,18 +2393,6 @@
       "publishedAt": "Thu, 02 Jul 2020 15:07:40 +0000",
       "category": "Privacy / Data Protection",
       "region": "USA"
-    },
-    {
-      "id": "54464 at https://www.ftc.gov",
-      "title": "Five cases yield tips to help keep your company Privacy Shield-compliant",
-      "summary": "Five cases yield tips to help keep your company Privacy Shield-compliant lfair September 3, 2019 | 3:32PM Five cases yield tips to help keep your company Privacy Shield-compliant By Lesley Fair For businesses that choose...",
-      "url": "https://www.ftc.gov/business-guidance/blog/2019/09/five-cases-yield-tips-help-keep-your-company-privacy-shield-compliant",
-      "source": "FTC Business Blog",
-      "publishedAt": "Tue, 03 Sep 2019 19:32:58 +0000",
-      "category": "Case & Enforcement",
-      "region": "USA",
-      "title_zh": "五个案例提供了帮助贵公司保持隐私盾合规性的提示",
-      "summary_zh": "五个案例提供有助于保持公司隐私盾合规性的提示lfair 2019年9月3日|下午3:32五个案例提供有助于保持公司隐私盾合规性的提示Lesley Fair对于选择...的企业"
     }
   ]
 }
