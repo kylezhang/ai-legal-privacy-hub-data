@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-12-18T05:22:25.323Z",
+  "lastSyncedAt": "2026-12-18T12:44:52.103Z",
   "items": [
+    {
+      "id": "bd0ad699-aa60-4ee7-9f70-1db729f553d7",
+      "title": "End of year message from EDPB Chair Anu Talus",
+      "summary": "When I look back on the year that has just gone by, the first thing that comes to mind is how the interplay between digital innovation and fundamental rights has grown ever more critical. The rapid evolution of technolog...",
+      "url": "https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en",
+      "source": "EDPB",
+      "publishedAt": "Fri, 18 Dec 2026 12:00:00 +0000",
+      "category": "Case & Enforcement",
+      "region": "EU",
+      "title_zh": "EDPB主席Anu Talus的年终致辞",
+      "summary_zh": "当我回顾刚刚过去的一年时，首先映入脑海的是数字创新与基本权利之间的相互作用变得愈发重要。技术的快速发展……"
+    },
     {
       "id": "https://oecd.ai/en/wonk/from-dialogue-to-delivery-making-ai-governance-work-in-southeast-asia",
       "title": "From dialogue to delivery: making AI governance work in Southeast Asia - OECD.AI",
@@ -2381,16 +2393,6 @@
       "url": "https://www.ftc.gov/business-guidance/blog/2020/07/privacycon-2020-time-its-virtual",
       "source": "FTC Business Blog",
       "publishedAt": "Mon, 20 Jul 2020 19:33:45 +0000",
-      "category": "Privacy / Data Protection",
-      "region": "USA"
-    },
-    {
-      "id": "54621 at https://www.ftc.gov",
-      "title": "PrivacyCon 2020: What you’ll see on the webcast",
-      "summary": "PrivacyCon 2020: What you’ll see on the webcast lfair July 2, 2020 | 11:07AM PrivacyCon 2020: What you’ll see on the webcast By Lesley Fair PrivacyCon is going virtual this year. As the just-released agenda for the fifth...",
-      "url": "https://www.ftc.gov/business-guidance/blog/2020/07/privacycon-2020-what-youll-see-webcast",
-      "source": "FTC Business Blog",
-      "publishedAt": "Thu, 02 Jul 2020 15:07:40 +0000",
       "category": "Privacy / Data Protection",
       "region": "USA"
     }
