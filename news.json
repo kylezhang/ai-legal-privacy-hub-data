@@ -1,7 +1,67 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-12-22T00:35:19.706Z",
+  "lastSyncedAt": "2026-12-22T13:59:50.880Z",
   "items": [
+    {
+      "id": "https://www.ofgem.gov.uk/energy-policy-and-regulation/policy-and-regulatory-programmes/artificial-intelligence-ai-within-energy-sector",
+      "title": "Artificial intelligence | Ofgem",
+      "summary": "# Artificial intelligence ## AI regulatory laboratory (AI Reg Lab) Regulatory laboratories, known as ‘Reg Labs’, are for energy sector companies and their innovation partners. AI Reg Labs will be of interest to energy se...",
+      "url": "https://www.ofgem.gov.uk/energy-policy-and-regulation/policy-and-regulatory-programmes/artificial-intelligence-ai-within-energy-sector",
+      "source": "ofgem.gov.uk",
+      "publishedAt": "2026-12-22T13:59:47.635Z",
+      "category": "Compliance Guidance",
+      "region": "UK",
+      "title_zh": "人工智能 | Ofgem",
+      "summary_zh": "# 人工智能 ## 人工智能监管实验室（AI Reg Lab）监管实验室（简称“Reg Lab”）面向能源行业公司及其创新合作伙伴。AI监管实验室将引起能源……的兴趣。"
+    },
+    {
+      "id": "https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement",
+      "title": "Data Use and Access Act 2025: plans for commencement - GOV.UK",
+      "summary": "# Data Use and Access Act 2025: plans for commencement ## Background ### Stage 1 Stage 1 will include the commencement of technical provisions which clarify aspects of the legal framework; and measures requiring the gove...",
+      "url": "https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement",
+      "source": "GOV.UK",
+      "publishedAt": "2026-12-22T13:59:47.635Z",
+      "category": "Compliance Guidance",
+      "region": "UK",
+      "title_zh": "《2025年数据使用和访问法案》：实施计划 - GOV.UK",
+      "summary_zh": "# 《2025年数据使用和访问法案》：实施计划 ## 背景 ### 第一阶段 第一阶段将包括实施澄清法律框架各方面的技术条款；以及需要政府……的措施。"
+    },
+    {
+      "id": "https://www.oaic.gov.au/news/media-centre/landmark-code-sets-new-standard-for-childrens-online-privacy",
+      "title": "Landmark code sets new standard for children’s online privacy | OAIC",
+      "summary": "From 10 December 2027, the Code will introduce new protections for children’s personal information when they are using online services such as games, educational apps, AI chatbots, and social media services up until the ...",
+      "url": "https://www.oaic.gov.au/news/media-centre/landmark-code-sets-new-standard-for-childrens-online-privacy",
+      "source": "OAIC",
+      "publishedAt": "2026-12-22T13:59:47.635Z",
+      "category": "Privacy / Data Protection",
+      "region": "Australia",
+      "title_zh": "里程碑式准则为儿童的在线隐私设定了新标准 | OAIC",
+      "summary_zh": "自2027年12月10日起，该《准则》将为儿童在使用游戏、教育应用程序、人工智能聊天机器人和社交媒体服务等在线服务时，为其个人信息提供新的保护，直至……"
+    },
+    {
+      "id": "https://www.coe.int/en/web/artificial-intelligence/-/the-council-of-europe-calls-for-responsible-governance-of-ai-at-un-security-council",
+      "title": "The Council of Europe calls for responsible governance of AI at UN General Assembly - Artificial Intelligence",
+      "summary": "Council of Europe contributed to the Informal UN General assembly Plenary Meeting on responsible artificial intelligence, which took place in New York on 15 December. [...] The intervention highlighted the Council of Eur...",
+      "url": "https://www.coe.int/en/web/artificial-intelligence/-/the-council-of-europe-calls-for-responsible-governance-of-ai-at-un-security-council",
+      "source": "Council of Europe",
+      "publishedAt": "2026-12-22T13:59:47.635Z",
+      "category": "Compliance Guidance",
+      "region": "Global",
+      "title_zh": "欧洲委员会在联合国大会上呼吁对人工智能进行负责任的治理 - 人工智能",
+      "summary_zh": "欧洲委员会为12月15日在纽约举行的联合国大会关于负责任的人工智能非正式全体会议做出了贡献。[...]该发言强调了欧洲委员会……"
+    },
+    {
+      "id": "https://www.coe.int/en/web/artificial-intelligence/-/council-of-europe-at-the-internet-governance-forum-in-nairobi",
+      "title": "Council of Europe at the Internet Governance Forum in Nairobi - Artificial Intelligence",
+      "summary": "The Council of Europe has been laying the groundwork for agreed global rules on our technological future, including in areas like cybercrime, data protection, AI and online child sexual abuse. As part of that global driv...",
+      "url": "https://www.coe.int/en/web/artificial-intelligence/-/council-of-europe-at-the-internet-governance-forum-in-nairobi",
+      "source": "Council of Europe",
+      "publishedAt": "2026-12-22T13:59:47.635Z",
+      "category": "Privacy / Data Protection",
+      "region": "Global",
+      "title_zh": "欧洲委员会出席内罗毕互联网治理论坛——人工智能",
+      "summary_zh": "欧洲委员会一直在为我们技术未来的全球统一规则奠定基础，包括网络犯罪、数据保护、人工智能和网上儿童性虐待等领域。作为这一全球努力的一部分……"
+    },
     {
       "id": "bd0ad699-aa60-4ee7-9f70-1db729f553d7",
       "title": "End of year message from EDPB Chair Anu Talus",
@@ -2337,64 +2397,6 @@
       "region": "USA",
       "title_zh": "2000万美元的联邦贸易委员会和解解决了微软Xbox非法收集儿童数据的问题： COPPA合规性的游戏规则改变者",
       "summary_zh": "$ 2000万FTC和解解决了Microsoft Xbox非法收集儿童数据的问题： COPPA合规性的游戏规则改变者lfair 2023年6月5日|上午9:25 $ 2000万FTC和解解决了Microsoft Xbox非法收集问题..."
-    },
-    {
-      "id": "80563 at https://www.ftc.gov",
-      "title": "Tenant screening practices: The FTC wants to hear from you",
-      "summary": "Tenant screening practices: The FTC wants to hear from you lfair February 27, 2023 | 3:55PM Tenant screening practices: The FTC wants to hear from you By Whitney Moore, Attorney, FTC Division of Privacy and Identity Prot...",
-      "url": "https://www.ftc.gov/business-guidance/blog/2023/02/tenant-screening-practices-ftc-wants-hear-you",
-      "source": "FTC Business Blog",
-      "publishedAt": "Mon, 27 Feb 2023 20:55:42 +0000",
-      "category": "Case & Enforcement",
-      "region": "USA",
-      "title_zh": "租户筛选实践： FTC希望听取您的意见",
-      "summary_zh": "租户筛查实践： FTC希望听取您的意见2023年2月27日|下午3:55租户筛查实践： FTC希望听取您的意见FTC隐私和身份保护部门律师Whitney Moore..."
-    },
-    {
-      "id": "https://artificialintelligenceact.eu/?p=5832",
-      "title": "Standard Setting",
-      "summary": "This page aims to provide an easily accessible overview of AI safety standard setting under the EU AI Act. It covers the broader context and rationale for EU AI standard setting, the standard setting process, and questio...",
-      "url": "https://artificialintelligenceact.eu/standard-setting-overview/?utm_source=rss&utm_medium=rss&utm_campaign=standard-setting-overview",
-      "source": "EU AI Act",
-      "publishedAt": "Fri, 16 Dec 2022 10:23:23 +0000",
-      "category": "Policy / Regulation",
-      "region": "EU",
-      "title_zh": "标准设置",
-      "summary_zh": "本页面旨在根据《欧盟人工智能法案》提供易于访问的人工智能安全标准设置概述。 它涵盖了欧盟人工智能标准制定、标准制定过程和问题的更广泛背景和基本原理……"
-    },
-    {
-      "id": "54696 at https://www.ftc.gov",
-      "title": "Will your research take centerstage at PrivacyCon 2021?",
-      "summary": "Will your research take centerstage at PrivacyCon 2021? lfair December 16, 2020 | 10:08AM Will your research take centerstage at PrivacyCon 2021? By Lesley Fair It’s an annual celebration of the innovative, the audacious...",
-      "url": "https://www.ftc.gov/business-guidance/blog/2020/12/will-your-research-take-centerstage-privacycon-2021",
-      "source": "FTC Business Blog",
-      "publishedAt": "Wed, 16 Dec 2020 15:08:33 +0000",
-      "category": "Privacy / Data Protection",
-      "region": "USA",
-      "title_zh": "您的研究会在2021年隐私大会上占据中心位置吗？",
-      "summary_zh": "您的研究会在2021年PrivacyCon上占据中心位置吗？ lfair 2020年12月16日|上午10:08您的研究会在2021年PrivacyCon上占据中心位置吗？ Lesley Fair每年庆祝创新、大胆……"
-    },
-    {
-      "id": "54694 at https://www.ftc.gov",
-      "title": "FTC issues 6(b) orders to social media and video streaming services",
-      "summary": "FTC issues 6(b) orders to social media and video streaming services lfair December 14, 2020 | 2:11PM FTC issues 6(b) orders to social media and video streaming services By Lesley Fair One digit can make a lot of differen...",
-      "url": "https://www.ftc.gov/business-guidance/blog/2020/12/ftc-issues-6b-orders-social-media-video-streaming-services",
-      "source": "FTC Business Blog",
-      "publishedAt": "Mon, 14 Dec 2020 19:11:16 +0000",
-      "category": "Case & Enforcement",
-      "region": "USA",
-      "title_zh": "FTC向社交媒体和视频流服务发出6 (b)订单",
-      "summary_zh": "FTC发布6 (b)社交媒体和视频流服务订单lfair 2020年12月14日| 2:11 PM FTC发布6 (b)社交媒体和视频流服务订单By Lesley Fair One digit can make a lot of differentise..."
-    },
-    {
-      "id": "54631 at https://www.ftc.gov",
-      "title": "PrivacyCon 2020: This time it’s virtual",
-      "summary": "PrivacyCon 2020: This time it’s virtual lfair July 20, 2020 | 3:33PM PrivacyCon 2020: This time it’s virtual By Lesley Fair “Curtain up. Light the lights.” The FTC’s fifth PrivacyCon begins tomorrow, July 21, 2020, at 9:...",
-      "url": "https://www.ftc.gov/business-guidance/blog/2020/07/privacycon-2020-time-its-virtual",
-      "source": "FTC Business Blog",
-      "publishedAt": "Mon, 20 Jul 2020 19:33:45 +0000",
-      "category": "Privacy / Data Protection",
-      "region": "USA"
     }
   ]
 }
