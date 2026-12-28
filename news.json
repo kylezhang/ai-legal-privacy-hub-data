@@ -1,7 +1,79 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-12-28T06:32:20.361Z",
+  "lastSyncedAt": "2026-12-28T22:27:55.499Z",
   "items": [
+    {
+      "id": "https://www.gov.uk/search/guidance-and-regulation?parent=%2Fbusiness-and-industry%2Fartificial-intelligence&topic=7a4fba0a-f8d5-4aed-9d73-8a455c6ba7ac",
+      "title": "Guidance and regulation - GOV.UK",
+      "summary": "Departments, agencies and public bodies News stories, speeches, letters and notices Detailed guidance, regulations and rules Reports, analysis and official statistics Consultations and strategy Data, Freedom of Informati...",
+      "url": "https://www.gov.uk/search/guidance-and-regulation?parent=%2Fbusiness-and-industry%2Fartificial-intelligence&topic=7a4fba0a-f8d5-4aed-9d73-8a455c6ba7ac",
+      "source": "GOV.UK",
+      "publishedAt": "2026-12-28T22:27:52.044Z",
+      "category": "Compliance Guidance",
+      "region": "UK",
+      "title_zh": "指南和法规 - GOV.UK",
+      "summary_zh": "部门、机构和公共团体新闻报道、演讲、信函和通知详细指南、法规和规则报告、分析和官方统计数据磋商和战略数据、信息自由……"
+    },
+    {
+      "id": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/pipeda_r",
+      "title": "PIPEDA reform: Submissions, recommendations and research - Office of the Privacy Commissioner of Canada",
+      "summary": "# PIPEDA reform: Submissions, recommendations and research In November 2020, the government introduced Bill C-11, An Act to enact the Consumer Privacy Protection Act and the Personal Information and Data Protection Tribu...",
+      "url": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/pipeda_r",
+      "source": "OPC Canada",
+      "publishedAt": "2026-12-28T22:27:52.044Z",
+      "category": "Privacy / Data Protection",
+      "region": "Canada",
+      "title_zh": "PIPEDA改革：意见书、建议和研究 - 加拿大隐私专员办公室",
+      "summary_zh": "# PIPEDA改革：意见书、建议和研究2020年11月，政府提出了C-11号法案，即《颁布〈消费者隐私保护法〉和〈个人信息和数据保护法庭法〉的法案》……"
+    },
+    {
+      "id": "https://www.imda.gov.sg/how-we-can-help/techskills-accelerator-tesa/national-ai-impact-programme",
+      "title": "National AI Impact Programme (NAIIP) | IMDA",
+      "summary": "Learn how we as the Infocomm Media Development Authority (IMDA) drive Singapore’s digital transformation by building a vibrant digital economy and an inclusive digital society. Our Identity, Leadership and Accolades Sing...",
+      "url": "https://www.imda.gov.sg/how-we-can-help/techskills-accelerator-tesa/national-ai-impact-programme",
+      "source": "IMDA",
+      "publishedAt": "2026-12-28T22:27:52.044Z",
+      "category": "Compliance Guidance",
+      "region": "Singapore",
+      "title_zh": "国家人工智能影响力计划（NAIIP）| IMDA",
+      "summary_zh": "了解我们作为资讯通信媒体发展管理局（IMDA）如何通过建设充满活力的数字经济和包容的数字社会来推动新加坡的数字化转型。我们的身份、领导力和荣誉……"
+    },
+    {
+      "id": "https://aiverifyfoundation.sg/events/aivf-wrapped-2026-the-year-of-agentic-ai",
+      "title": "AIVF Wrapped 2026: The year of Agentic AI - AI Verify Foundation",
+      "summary": "# What changes when AI starts to act on its own? - Updated the Model AI Governance Framework for Agentic AI in July, with feedback from more than 60 organisations, giving organisations a foundation for governing systems ...",
+      "url": "https://aiverifyfoundation.sg/events/aivf-wrapped-2026-the-year-of-agentic-ai",
+      "source": "AI Verify Foundation",
+      "publishedAt": "2026-12-28T22:27:52.044Z",
+      "category": "Compliance Guidance",
+      "region": "Singapore",
+      "title_zh": "AIVF 2026年回顾：智能体AI元年 - AI Verify基金会",
+      "summary_zh": "# 当人工智能开始自行行动时，会发生哪些变化？- 7月更新了《自主式人工智能示范治理框架》，该框架采纳了60多家组织的反馈意见，为各组织提供了治理系统……的基础。"
+    },
+    {
+      "id": "https://oaic.gov.au/news/media-centre/new-ai-transparency-rule-gives-australians-greater-control-over-their-data",
+      "title": "New AI transparency rule gives Australians greater control over their data | OAIC",
+      "summary": "From 10 December 2026, entities that are regulated by the Privacy Act, including medium and large companies and Commonwealth government agencies, must insert information into their privacy policies about their use of aut...",
+      "url": "https://oaic.gov.au/news/media-centre/new-ai-transparency-rule-gives-australians-greater-control-over-their-data",
+      "source": "OAIC",
+      "publishedAt": "2026-12-28T22:27:52.044Z",
+      "category": "Privacy / Data Protection",
+      "region": "Australia",
+      "title_zh": "新的人工智能透明度规则让澳大利亚人对其数据拥有更大的控制权 | OAIC",
+      "summary_zh": "自2026年12月10日起，受《隐私法》监管的实体（包括中型和大型公司以及联邦政府机构）必须在其隐私政策中列入有关其使用……的信息。"
+    },
+    {
+      "id": "https://www.unesco.org/en/articles/principles-practice-putting-ai-ethics-work-london-and-ljubljana",
+      "title": "From principles to practice: Putting AI ethics to work in London and",
+      "summary": "# From principles to practice: Putting AI ethics to work in London and Ljubljana ## Ljubljana: Making AI systems fairer and more inclusive Drawing on the EU AI Act, international frameworks and UNESCO’s Recommendation on...",
+      "url": "https://www.unesco.org/en/articles/principles-practice-putting-ai-ethics-work-london-and-ljubljana",
+      "source": "UNESCO",
+      "publishedAt": "2026-12-28T22:27:52.044Z",
+      "category": "Compliance Guidance",
+      "region": "Global",
+      "title_zh": "从原则到实践：在伦敦和卢布尔雅那将人工智能伦理付诸实施",
+      "summary_zh": "# 从原则到实践：在伦敦和卢布尔雅那将人工智能伦理付诸实践 ## 卢布尔雅那：使人工智能系统更加公平和包容借鉴欧盟《人工智能法案》、国际框架和联合国教科文组织关于……的建议……"
+    },
     {
       "id": "https://www.ofgem.gov.uk/energy-policy-and-regulation/policy-and-regulatory-programmes/artificial-intelligence-ai-within-energy-sector",
       "title": "Artificial intelligence | Ofgem",
@@ -2325,78 +2397,6 @@
       "region": "EU",
       "title_zh": "《人工智能法案》的强大治理： Novelli等人的见解和亮点（ 2024年）",
       "summary_zh": "在最近关于强大的欧洲人工智能治理的出版物中， Claudio Novelli、Philipp Hacker、Jessica Morley、Jarle Trondal和Luciano Floridi追求两个主要目标：解释人工智能的治理框架..."
-    },
-    {
-      "id": "https://artificialintelligenceact.eu/?p=4070",
-      "title": "The AI Office is hiring",
-      "summary": "The European Commission is recruiting contract agents who are AI technology specialists to govern the most cutting-edge AI models. Deadline to apply is 12:00 CET on 27 March (application form). Role This is an opportunit...",
-      "url": "https://artificialintelligenceact.eu/the-ai-office-is-hiring/?utm_source=rss&utm_medium=rss&utm_campaign=the-ai-office-is-hiring",
-      "source": "EU AI Act",
-      "publishedAt": "Fri, 22 Mar 2024 18:27:42 +0000",
-      "category": "Policy / Regulation",
-      "region": "EU",
-      "title_zh": "人工智能办公室正在招聘",
-      "summary_zh": "欧盟委员会正在招募人工智能技术专家的合同代理商，以管理最先进的人工智能模型。 申请截止时间为欧洲中部时间3月27日中午12:00 （申请表）。 角色这是一个机会..."
-    },
-    {
-      "id": "https://artificialintelligenceact.eu/?p=4061",
-      "title": "The AI Office: What is it, and how does it work?",
-      "summary": "In this overview, we offer a summary of the key elements of the AI Office relevant for those interested in AI governance. We’ve highlighted the responsibilities of the AI Office, its role within the European Commission, ...",
-      "url": "https://artificialintelligenceact.eu/the-ai-office-summary/?utm_source=rss&utm_medium=rss&utm_campaign=the-ai-office-summary",
-      "source": "EU AI Act",
-      "publishedAt": "Thu, 21 Mar 2024 20:11:08 +0000",
-      "category": "Policy / Regulation",
-      "region": "EU",
-      "title_zh": "人工智能办公室：它是什么，它是如何工作的？",
-      "summary_zh": "在本概述中，我们总结了与人工智能治理相关的人工智能办公室的关键要素。 我们强调了人工智能办公室的职责及其在欧盟委员会中的作用，..."
-    },
-    {
-      "id": "https://artificialintelligenceact.eu/?p=3710",
-      "title": "AI Act Implementation: Timelines & Next steps",
-      "summary": "In this article we provide an outline of the key dates relevant to the implementation of the AI Act. We also list some secondary legislation that the Commission might add to supplement the AI Act, and some guidelines it ...",
-      "url": "https://artificialintelligenceact.eu/ai-act-implementation-next-steps/?utm_source=rss&utm_medium=rss&utm_campaign=ai-act-implementation-next-steps",
-      "source": "EU AI Act",
-      "publishedAt": "Wed, 28 Feb 2024 14:58:33 +0000",
-      "category": "Compliance Guidance",
-      "region": "EU",
-      "title_zh": "人工智能法案实施：时间表和后续步骤",
-      "summary_zh": "在本文中，我们概述了与实施《人工智能法案》相关的关键日期。 我们还列出了委员会可能为补充《人工智能法》而增加的一些次级立法，以及一些指导方针……"
-    },
-    {
-      "id": "https://artificialintelligenceact.eu/?p=3462",
-      "title": "High-level summary of the AI Act",
-      "summary": "Everything you need to know about the AI Act in ten minutes....",
-      "url": "https://artificialintelligenceact.eu/high-level-summary/?utm_source=rss&utm_medium=rss&utm_campaign=high-level-summary",
-      "source": "EU AI Act",
-      "publishedAt": "Tue, 27 Feb 2024 12:09:51 +0000",
-      "category": "Policy / Regulation",
-      "region": "EU",
-      "title_zh": "《人工智能法案》的高级摘要",
-      "summary_zh": "您需要在十分钟内了解的有关人工智能法案的所有信息...."
-    },
-    {
-      "id": "81160 at https://www.ftc.gov",
-      "title": "Hey, Alexa! What are you doing with my data?",
-      "summary": "Hey, Alexa! What are you doing with my data? lfair June 13, 2023 | 12:49PM Hey, Alexa! What are you doing with my data? By Elisa Jillson What you say in your home, what you do in your home. It doesn’t get more private th...",
-      "url": "https://www.ftc.gov/business-guidance/blog/2023/06/hey-alexa-what-are-you-doing-my-data",
-      "source": "FTC Business Blog",
-      "publishedAt": "Tue, 13 Jun 2023 16:49:41 +0000",
-      "category": "Case & Enforcement",
-      "region": "USA",
-      "title_zh": "嘿， Alexa ！你对我的数据做了什么？",
-      "summary_zh": "嘿， Alexa ！您对我的数据做了什么？ lfair 2023年6月13日|中午12:49嘿， Alexa ！ 你对我的数据做了什么？ 作者： Elisa Jillson您在家里说的话，在家里做的事。 它不会变得更加私密……"
-    },
-    {
-      "id": "81115 at https://www.ftc.gov",
-      "title": "$20 million FTC settlement addresses Microsoft Xbox illegal collection of kids’ data: A game changer for COPPA compliance",
-      "summary": "$20 million FTC settlement addresses Microsoft Xbox illegal collection of kids’ data: A game changer for COPPA compliance lfair June 5, 2023 | 9:25AM $20 million FTC settlement addresses Microsoft Xbox illegal collection...",
-      "url": "https://www.ftc.gov/business-guidance/blog/2023/06/20-million-ftc-settlement-addresses-microsoft-xbox-illegal-collection-kids-data-game-changer-coppa",
-      "source": "FTC Business Blog",
-      "publishedAt": "Mon, 05 Jun 2023 13:25:12 +0000",
-      "category": "Case & Enforcement",
-      "region": "USA",
-      "title_zh": "2000万美元的联邦贸易委员会和解解决了微软Xbox非法收集儿童数据的问题： COPPA合规性的游戏规则改变者",
-      "summary_zh": "$ 2000万FTC和解解决了Microsoft Xbox非法收集儿童数据的问题： COPPA合规性的游戏规则改变者lfair 2023年6月5日|上午9:25 $ 2000万FTC和解解决了Microsoft Xbox非法收集问题..."
     }
   ]
 }
