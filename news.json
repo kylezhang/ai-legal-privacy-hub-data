@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-12-29T07:06:07.169Z",
+  "lastSyncedAt": "2026-12-29T19:57:30.060Z",
   "items": [
+    {
+      "id": "http://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement",
+      "title": "Data Use and Access Act 2025: plans for commencement - GOV.UK",
+      "summary": "# Data Use and Access Act 2025: plans for commencement ## Background ### Stage 1 Stage 1 will include the commencement of technical provisions which clarify aspects of the legal framework; and measures requiring the gove...",
+      "url": "http://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement",
+      "source": "GOV.UK",
+      "publishedAt": "2026-12-29T19:57:27.026Z",
+      "category": "Compliance Guidance",
+      "region": "UK",
+      "title_zh": "《2025年数据使用和访问法案》：实施计划 - GOV.UK",
+      "summary_zh": "# 《2025年数据使用和访问法案》：实施计划 ## 背景 ### 第一阶段 第一阶段将包括实施澄清法律框架各方面的技术条款；以及需要政府……的措施。"
+    },
     {
       "id": "https://www.gov.uk/search/guidance-and-regulation?parent=%2Fbusiness-and-industry%2Fartificial-intelligence&topic=7a4fba0a-f8d5-4aed-9d73-8a455c6ba7ac",
       "title": "Guidance and regulation - GOV.UK",
@@ -2385,18 +2397,6 @@
       "region": "EU",
       "title_zh": "为什么要在欧盟人工智能办公室工作？",
       "summary_zh": "这可能不适合所有人，但有很多很好的理由需要考虑，包括对全球人工智能治理产生影响的潜力，利用先发优势等等……"
-    },
-    {
-      "id": "https://artificialintelligenceact.eu/?p=4672",
-      "title": "Robust governance for the AI Act: Insights and highlights from Novelli et al. (2024)",
-      "summary": "In their recent publication on robust European AI governance, Claudio Novelli, Philipp Hacker, Jessica Morley, Jarle Trondal, and Luciano Floridi pursue two main objectives: explaining the governance framework of the AI ...",
-      "url": "https://artificialintelligenceact.eu/robust-governance-for-the-ai-act/?utm_source=rss&utm_medium=rss&utm_campaign=robust-governance-for-the-ai-act",
-      "source": "EU AI Act",
-      "publishedAt": "Fri, 24 May 2024 20:48:11 +0000",
-      "category": "Compliance Guidance",
-      "region": "EU",
-      "title_zh": "《人工智能法案》的强大治理： Novelli等人的见解和亮点（ 2024年）",
-      "summary_zh": "在最近关于强大的欧洲人工智能治理的出版物中， Claudio Novelli、Philipp Hacker、Jessica Morley、Jarle Trondal和Luciano Floridi追求两个主要目标：解释人工智能的治理框架..."
     }
   ]
 }
