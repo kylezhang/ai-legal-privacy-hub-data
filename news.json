@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-12-30T06:25:30.094Z",
+  "lastSyncedAt": "2026-12-30T19:31:05.614Z",
   "items": [
+    {
+      "id": "https://www.oaic.gov.au/news/media-centre/new-ai-transparency-rule-gives-australians-greater-control-over-their-data?ref=ppc.land",
+      "title": "New AI transparency rule gives Australians greater control over their data | OAIC",
+      "summary": "From 10 December 2026, entities that are regulated by the Privacy Act, including medium and large companies and Commonwealth government agencies, must insert information into their privacy policies about their use of aut...",
+      "url": "https://www.oaic.gov.au/news/media-centre/new-ai-transparency-rule-gives-australians-greater-control-over-their-data?ref=ppc.land",
+      "source": "OAIC",
+      "publishedAt": "2026-12-30T19:31:02.844Z",
+      "category": "Privacy / Data Protection",
+      "region": "Australia",
+      "title_zh": "新的人工智能透明度规则让澳大利亚人能够更好地掌控自己的数据 | OAIC",
+      "summary_zh": "自2026年12月10日起，受《隐私法》监管的实体（包括中型和大型公司以及联邦政府机构）必须在其隐私政策中列入有关其使用自动……的信息。"
+    },
     {
       "id": "http://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement",
       "title": "Data Use and Access Act 2025: plans for commencement - GOV.UK",
@@ -2385,18 +2397,6 @@
       "region": "EU",
       "title_zh": "通用人工智能业务守则简介",
       "summary_zh": "最后更新日期： 2025年8月14日。 随着《人工智能法案》的实施逐步展开，了解《条例》中包含的不同执法机制非常重要。 其中最重要的是通用……"
-    },
-    {
-      "id": "https://artificialintelligenceact.eu/?p=4812",
-      "title": "Why work at the EU AI Office?",
-      "summary": "It's probably not for everyone, but there are a lot of great reasons to consider, including the potential to have an impact on AI governance worldwide, leveraging the first-mover advantage, and more....",
-      "url": "https://artificialintelligenceact.eu/why-work-at-the-eu-ai-office/?utm_source=rss&utm_medium=rss&utm_campaign=why-work-at-the-eu-ai-office",
-      "source": "EU AI Act",
-      "publishedAt": "Fri, 07 Jun 2024 18:56:02 +0000",
-      "category": "Policy / Regulation",
-      "region": "EU",
-      "title_zh": "为什么要在欧盟人工智能办公室工作？",
-      "summary_zh": "这可能不适合所有人，但有很多很好的理由需要考虑，包括对全球人工智能治理产生影响的潜力，利用先发优势等等……"
     }
   ]
 }
