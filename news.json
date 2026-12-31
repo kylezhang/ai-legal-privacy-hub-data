@@ -1,7 +1,17 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-12-31T06:20:47.433Z",
+  "lastSyncedAt": "2026-12-31T19:50:54.580Z",
   "items": [
+    {
+      "id": "https://oecd.ai/en/wonk/how-can-policymakers-manage-ai-risks-under-uncertainty",
+      "title": "How can policymakers manage AI risks under uncertainty? - OECD.AI",
+      "summary": "# How can policymakers manage AI risks under uncertainty? - At the social and economic level, governments can monitor emerging impacts and strengthen society’s capacity to absorb disruption through workforce policies, co...",
+      "url": "https://oecd.ai/en/wonk/how-can-policymakers-manage-ai-risks-under-uncertainty",
+      "source": "OECD AI",
+      "publishedAt": "2026-12-31T19:50:51.973Z",
+      "category": "Compliance Guidance",
+      "region": "Global"
+    },
     {
       "id": "https://www.oaic.gov.au/news/media-centre/new-ai-transparency-rule-gives-australians-greater-control-over-their-data?ref=ppc.land",
       "title": "New AI transparency rule gives Australians greater control over their data | OAIC",
@@ -2385,18 +2395,6 @@
       "region": "EU",
       "title_zh": "《人工智能法案》：欧盟成员国的责任",
       "summary_zh": "如果您不确定谁正在实施和执行《欧盟人工智能法案》，以及具体的时间框架是什么，您可能会发现这篇文章--以及我们关于欧盟委员会（ AI办公室）职责的文章--非常有帮助。"
-    },
-    {
-      "id": "https://artificialintelligenceact.eu/?p=4877",
-      "title": "An Introduction to the Code of Practice for General-Purpose AI",
-      "summary": "Last updated: 14 August 2025. As AI Act implementation gradually unfolds, it is important to understand the different mechanisms of enforcement included in the Regulation. One of the most important is the general-purpose...",
-      "url": "https://artificialintelligenceact.eu/introduction-to-code-of-practice/?utm_source=rss&utm_medium=rss&utm_campaign=introduction-to-code-of-practice",
-      "source": "EU AI Act",
-      "publishedAt": "Wed, 03 Jul 2024 09:50:08 +0000",
-      "category": "Case & Enforcement",
-      "region": "EU",
-      "title_zh": "通用人工智能业务守则简介",
-      "summary_zh": "最后更新日期： 2025年8月14日。 随着《人工智能法案》的实施逐步展开，了解《条例》中包含的不同执法机制非常重要。 其中最重要的是通用……"
     }
   ]
 }
