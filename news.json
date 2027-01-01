@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "lastSyncedAt": "2027-01-01T06:54:11.268Z",
+  "lastSyncedAt": "2027-01-01T19:51:51.412Z",
   "items": [
+    {
+      "id": "https://www.ofgem.gov.uk/artificial-intelligence",
+      "title": "Artificial intelligence | Ofgem",
+      "summary": "# Artificial intelligence ## AI regulatory laboratory (AI Reg Lab) Regulatory laboratories, known as ‘Reg Labs’, are for energy sector companies and their innovation partners. AI Reg Labs will be of interest to energy se...",
+      "url": "https://www.ofgem.gov.uk/artificial-intelligence",
+      "source": "ofgem.gov.uk",
+      "publishedAt": "2027-01-01T19:51:48.668Z",
+      "category": "Compliance Guidance",
+      "region": "UK",
+      "title_zh": "人工智能 | Ofgem",
+      "summary_zh": "# 人工智能 ## 人工智能监管实验室（AI Reg Lab）监管实验室（简称“Reg Lab”）面向能源行业公司及其创新合作伙伴。人工智能监管实验室将引起能源……的兴趣。"
+    },
     {
       "id": "https://oecd.ai/en/wonk/how-can-policymakers-manage-ai-risks-under-uncertainty",
       "title": "How can policymakers manage AI risks under uncertainty? - OECD.AI",
@@ -2385,18 +2397,6 @@
       "region": "EU",
       "title_zh": "《人工智能法案》：欧盟委员会（ AI办公室）的责任",
       "summary_zh": "如果您不确定谁正在实施和执行新的数字法律，以及具体的时间框架是什么，您可能会发现这篇文章-以及我们关于欧盟成员国责任的文章-非常有用。表..."
-    },
-    {
-      "id": "https://artificialintelligenceact.eu/?p=5259",
-      "title": "The AI Act: Responsibilities of the EU Member States",
-      "summary": "If you are unsure who is implementing and enforcing the EU AI Act and what the specific time frames are, you might find this post—and our post on the responsibilities of the European Commission (AI Office)—very helpful. ...",
-      "url": "https://artificialintelligenceact.eu/responsibilities-of-member-states/?utm_source=rss&utm_medium=rss&utm_campaign=responsibilities-of-member-states",
-      "source": "EU AI Act",
-      "publishedAt": "Thu, 22 Aug 2024 11:06:23 +0000",
-      "category": "Policy / Regulation",
-      "region": "EU",
-      "title_zh": "《人工智能法案》：欧盟成员国的责任",
-      "summary_zh": "如果您不确定谁正在实施和执行《欧盟人工智能法案》，以及具体的时间框架是什么，您可能会发现这篇文章--以及我们关于欧盟委员会（ AI办公室）职责的文章--非常有帮助。"
     }
   ]
 }
